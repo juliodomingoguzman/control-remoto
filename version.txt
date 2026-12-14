@@ -1,4 +1,4 @@
-version=5.1
-url=https://github.com/juliodomingoguzman/control-remoto/releases/download/v5.1/TecniMotos5.1HWID.exe
-sha256:f6732bbfcba8608ed2d68293f5a3fb411a4f317b7afdd646005a0393c3d24a05
+version=5.2
+url=https://github.com/juliodomingoguzman/control-remoto/releases/download/v5.2/TecniMotos5.2HWID.exe
+sha256:58d5db5fff79e2526d44ff329787933494f5cce61aae261924b6e10bc6b4aa19
 
